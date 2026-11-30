@@ -1,8 +1,8 @@
 ---
-title: YOUR NAME
+title: Reyhan
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm Reyhan Seçgin 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
